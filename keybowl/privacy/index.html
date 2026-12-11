@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keybowl Privacy Policy</title>
+<meta name="description" content="Keybowl is an offline password manager. It collects no data.">
+<link rel="icon" href="/assets/keybowl-icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="tr" href="/keybowl/privacy/tr/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/keybowl-icon.svg" alt="">Keybowl</a>
+  <a class="lang" href="/keybowl/privacy/tr/" hreflang="tr" lang="tr">Türkçe</a>
+</header>
+<main>
+<h1>Keybowl Privacy Policy</h1>
+<p class="meta">Last updated: 11 December 2026</p>
+
+<p>Keybowl is a password manager made by Strigidae Studio (operated by
+Nejdet Dalaslan), İstanbul, Türkiye, “we” below.</p>
+
+<div class="callout"><strong>We do not collect any data.</strong> Keybowl has
+no account, no servers, no cloud and no analytics. Everything you save stays
+on your phone, encrypted with a key only your master password, your Recovery
+Kit or your phone's biometric unlock can open. We cannot see, recover or hand
+over your vault, even if asked to.</div>
+
+<h2>What stays on your phone</h2>
+<ul>
+<li>Your vault: logins, passkeys, cards, notes, Wi-Fi networks and settings.
+Each entry is encrypted (AES-256-GCM, key derived from your master password
+with Argon2id).</li>
+<li>It is excluded from iCloud and Android device backups. Only you make
+copies, as <code>.kbw</code> backup files, wherever you choose to save them.</li>
+</ul>
+
+<h2>The app never connects to the network</h2>
+<p>Keybowl contains no networking code and, on Android, does not even ask for
+internet permission. It sends nothing to us or to anyone else: no usage
+statistics, no crash reports, no advertising identifiers, no “phone home”
+checks.</p>
+<p>Moving your vault to a new phone happens directly between the two phones,
+by QR codes on screen or an encrypted file you share yourself. Both are
+encrypted end to end; whatever app you use to share the file (AirDrop, email,
+a messenger) only sees encrypted data.</p>
+
+<h2>Permissions and what they are used for</h2>
+<div class="table"><table>
+<thead><tr><th>Permission</th><th>Why</th><th>What happens to the data</th></tr></thead>
+<tbody>
+<tr><td>Camera</td><td>Scanning QR codes (moving to a new phone, Recovery Kit)</td><td>Frames are read on the phone and discarded. No photos or video are stored.</td></tr>
+<tr><td>Face ID / Touch ID / fingerprint</td><td>Unlocking without typing the master password, if you turn it on</td><td>Handled by iOS or Android. The app only learns “success” or “fail” and never receives your biometric data.</td></tr>
+<tr><td>Files / share sheet</td><td>Opening and saving backups, CSV imports and transfer packages that you pick</td><td>Only the files you pick, only when you pick them.</td></tr>
+<tr><td>AutoFill / credential provider</td><td>Offering your logins and passkeys in other apps and websites, if you turn it on</td><td>The system tells Keybowl which site or app is asking; this is used on the phone to find matching logins and not stored.</td></tr>
+</tbody>
+</table></div>
+
+<h2>Data the app stores handle</h2>
+<p>When you download Keybowl, Apple (App Store) or Google (Google Play) process
+your purchase and download under their own privacy policies. If you have
+agreed, in your phone's settings, to share diagnostics with app developers,
+Apple or Google may give us anonymous crash reports and aggregated download
+statistics. These never contain your vault.</p>
+
+<h2>When you contact us</h2>
+<p>If you email us (support or a security report), we receive your email
+address and what you write. We use it only to answer you and fix problems,
+keep it no longer than needed for that (at most 2 years), and never sell or
+share it, except with our email provider Google (Gmail), which stores the mail
+for us. Please never send us your passwords, master password or Recovery Kit;
+we will never ask for them.</p>
+
+<h2>Children</h2>
+<p>Keybowl does not collect data from anyone, including children.</p>
+
+<h2>Your rights</h2>
+<p>Because we hold no data about you from the app, there is nothing for us to
+access, correct or delete there: delete the app (and any backup files you
+made) and your data is gone. For emails you sent us, you can ask us to see,
+correct or delete them at
+<a href="mailto:gladiolus1750@gmail.com">gladiolus1750@gmail.com</a>. You may
+also complain to your data protection authority (in Türkiye the KVKK, in the
+EU the authority of your country).</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update the date above and describe the
+change in the app's store release notes. A version of Keybowl that collects
+data would need a new policy and your consent first; we have no plans for
+one.</p>
+
+<h2>Contact</h2>
+<p>Strigidae Studio (Nejdet Dalaslan), İstanbul, Türkiye<br>
+Email: <a href="mailto:gladiolus1750@gmail.com">gladiolus1750@gmail.com</a></p>
+</main>
+<footer>© 2026 Strigidae Studio</footer>
+</body>
+</html>

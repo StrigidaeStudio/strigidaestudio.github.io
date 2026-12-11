@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keybowl Gizlilik Politikası</title>
+<meta name="description" content="Keybowl çevrimdışı bir şifre yöneticisidir. Hiçbir veri toplamaz.">
+<link rel="icon" href="/assets/keybowl-icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="/keybowl/privacy/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/keybowl-icon.svg" alt="">Keybowl</a>
+  <a class="lang" href="/keybowl/privacy/" hreflang="en" lang="en">English</a>
+</header>
+<main>
+<h1>Keybowl Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 11 Aralık 2026</p>
+
+<p>Keybowl, Strigidae Studio (işleten: Nejdet Dalaslan), İstanbul, Türkiye
+tarafından geliştirilen bir şifre yöneticisidir; aşağıda “biz” olarak
+anılır. İngilizce sürüm ile bu çeviri arasında fark olursa İngilizce sürüm
+esas alınır.</p>
+
+<div class="callout"><strong>Hiçbir veri toplamıyoruz.</strong> Keybowl'da
+hesap, sunucu, bulut veya analitik yoktur. Kaydettiğiniz her şey telefonunuzda
+kalır ve yalnızca ana şifrenizin, Kurtarma Kitinizin ya da telefonunuzun
+biyometrik kilidinin açabileceği bir anahtarla şifrelenir. Kasanızı göremeyiz,
+kurtaramayız ve istense bile kimseye veremeyiz.</div>
+
+<h2>Telefonunuzda kalanlar</h2>
+<ul>
+<li>Kasanız: girişler, geçiş anahtarları, kartlar, notlar, Wi-Fi ağları ve
+ayarlar. Her kayıt şifrelenir (AES-256-GCM; anahtar, ana şifrenizden Argon2id
+ile türetilir).</li>
+<li>Kasa, iCloud ve Android cihaz yedeklerine dahil edilmez. Kopyayı yalnızca
+siz, <code>.kbw</code> yedek dosyası olarak, seçtiğiniz yere alırsınız.</li>
+</ul>
+
+<h2>Uygulama hiçbir zaman ağa bağlanmaz</h2>
+<p>Keybowl'da ağ kodu yoktur; Android'de internet izni bile istemez. Bize ya
+da başka birine hiçbir şey göndermez: kullanım istatistiği, çökme raporu,
+reklam kimliği veya “eve haber verme” kontrolü yoktur.</p>
+<p>Kasanızı yeni bir telefona taşımak, iki telefon arasında doğrudan,
+ekrandaki QR kodlarla ya da sizin paylaştığınız şifreli bir dosyayla olur.
+İkisi de uçtan uca şifrelidir; dosyayı paylaşmak için kullandığınız uygulama
+(AirDrop, e-posta, mesajlaşma uygulaması) yalnızca şifreli veriyi görür.</p>
+
+<h2>İzinler ve ne için kullanıldıkları</h2>
+<div class="table"><table>
+<thead><tr><th>İzin</th><th>Neden</th><th>Veriye ne olur</th></tr></thead>
+<tbody>
+<tr><td>Kamera</td><td>QR kod okumak (yeni telefona taşıma, Kurtarma Kiti)</td><td>Görüntüler telefonda okunur ve atılır. Fotoğraf veya video saklanmaz.</td></tr>
+<tr><td>Face ID / Touch ID / parmak izi</td><td>Açarsanız, ana şifreyi yazmadan kilidi açmak</td><td>iOS veya Android tarafından yürütülür. Uygulama yalnızca “başarılı” ya da “başarısız” sonucunu öğrenir, biyometrik verinizi hiç almaz.</td></tr>
+<tr><td>Dosyalar / paylaşım menüsü</td><td>Seçtiğiniz yedekleri, CSV içe aktarmaları ve aktarım paketlerini açmak ve kaydetmek</td><td>Yalnızca seçtiğiniz dosyalar, yalnızca seçtiğiniz anda.</td></tr>
+<tr><td>Otomatik doldurma / kimlik bilgisi sağlayıcı</td><td>Açarsanız, girişlerinizi ve geçiş anahtarlarınızı başka uygulama ve sitelerde sunmak</td><td>Sistem, Keybowl'a hangi site veya uygulamanın sorduğunu bildirir; bu bilgi telefonda eşleşen girişi bulmak için kullanılır ve saklanmaz.</td></tr>
+</tbody>
+</table></div>
+
+<h2>Uygulama mağazalarının işlediği veriler</h2>
+<p>Keybowl'u indirdiğinizde satın alma ve indirme işlemlerini Apple (App
+Store) veya Google (Google Play) kendi gizlilik politikalarına göre işler.
+Telefon ayarlarınızda tanılama verilerini geliştiricilerle paylaşmayı kabul
+ettiyseniz Apple veya Google bize anonim çökme raporları ve toplu indirme
+istatistikleri verebilir. Bunlar asla kasanızı içermez.</p>
+
+<h2>Bizimle iletişime geçtiğinizde</h2>
+<p>Bize e-posta gönderirseniz (destek veya güvenlik bildirimi), e-posta
+adresinizi ve yazdıklarınızı alırız. Bunları yalnızca size yanıt vermek ve
+sorunları gidermek için kullanır, bunun için gerekenden uzun (en fazla 2 yıl)
+saklamaz ve postalarımızı bizim için saklayan e-posta sağlayıcımız Google
+(Gmail) dışında kimseyle paylaşmaz, satmayız. Lütfen bize şifrelerinizi, ana
+şifrenizi veya Kurtarma Kitinizi asla göndermeyin; biz de asla istemeyiz.</p>
+
+<h2>Çocuklar</h2>
+<p>Keybowl, çocuklar dahil hiç kimseden veri toplamaz.</p>
+
+<h2>Haklarınız</h2>
+<p>Uygulamadan hakkınızda hiçbir veri tutmadığımız için orada erişilecek,
+düzeltilecek veya silinecek bir şey yoktur: uygulamayı (ve aldığınız yedek
+dosyalarını) silerseniz verileriniz de gider. Bize gönderdiğiniz e-postaları
+görmek, düzeltmek veya sildirmek için
+<a href="mailto:gladiolus1750@gmail.com">gladiolus1750@gmail.com</a> adresine
+yazabilirsiniz. Ayrıca veri koruma otoritesine (Türkiye'de KVKK, AB'de
+ülkenizin otoritesi) şikâyette bulunabilirsiniz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yukarıdaki tarihi günceller ve değişikliği
+uygulamanın mağaza sürüm notlarında açıklarız. Veri toplayan bir Keybowl
+sürümü önce yeni bir politika ve sizin onayınızı gerektirir; böyle bir
+planımız yok.</p>
+
+<h2>İletişim</h2>
+<p>Strigidae Studio (Nejdet Dalaslan), İstanbul, Türkiye<br>
+E-posta: <a href="mailto:gladiolus1750@gmail.com">gladiolus1750@gmail.com</a></p>
+</main>
+<footer>© 2026 Strigidae Studio</footer>
+</body>
+</html>
