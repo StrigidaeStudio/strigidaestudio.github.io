@@ -5,4 +5,6 @@ One folder per app, e.g. `keybowl/privacy/` (English) and `keybowl/privacy/tr/` 
 Shared styles in `assets/site.css` use values from the Keybowl design system tokens.
 Fonts: Inter and Space Grotesk (SIL OFL, licenses in `assets/fonts/`).
 
-Morse Master: `morse-master/privacy/` (English) and `morse-master/privacy/tr/` (Turkish, with the KVKK notice). When AdMob is added, `app-ads.txt` goes at the site root.
+Morse Master: `morse-master/privacy/` (English) and `morse-master/privacy/tr/` (Turkish, with the KVKK notice).
+
+`app-ads.txt` at the site root authorizes the studio's AdMob account. A Play listing uses it only when its developer website is `https://strigidaestudio.github.io`.
