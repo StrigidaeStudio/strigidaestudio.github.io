@@ -14,7 +14,7 @@
 </header>
 <main>
 <h1>Sevgiyle Edebiyat Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 28 Aralık 2026</p>
+<p class="meta">Son güncelleme: 31 Aralık 2026</p>
 
 <p>Sevgiyle Edebiyat, Strigidae Studio (işleten: Nejdet Dalaslan), İstanbul,
 Türkiye tarafından geliştirilen bir YKS edebiyat çalışma uygulamasıdır; aşağıda
@@ -47,6 +47,10 @@ ve sahte tıklamaları önleyebilmek için şu verileri kendiliğinden toplar:</
 reklam, geçmişteki davranışlarına göre değil, uygulamanın konusu ve yaklaşık
 konumun gibi genel bilgilere göre seçilir. Android reklam kimliğini uygulama
 okumaz. Soru çözerken, kart çalışırken ve denemede reklam göstermeyiz.</p>
+<p>İstersen Profil'den bir reklam videosu izleyip o gün için bütün reklamları
+kapatabilirsin. Videoyu izlemek zorunda değilsin; izlemediğinde de uygulamanın
+her bölümü açık kalır. O günün reklamsız olduğu bilgisi yalnızca telefonunda
+durur.</p>
 <p>Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deysen, reklamlardan
 önce Google'ın izin formunu görürsün ve seçimini sonradan Profil'den
 değiştirebilirsin.</p>
@@ -57,20 +61,31 @@ iş ortaklarının uygulamalarından gelen bilgileri nasıl kullanır?</a></p>
 <h2>Kullanım olayları</h2>
 <p>Hangi bölümlerin işe yaradığını anlamak için uygulama Google Firebase
 Analytics üzerinden olaylar gönderir; örneğin uygulamanın açılması, bir ekranın
-görüntülenmesi, bir turun veya denemenin başlaması ve bitmesi. Her olayla
+görüntülenmesi, bir turun bitmesi veya yarıda bırakılması, bir denemenin
+bitmesi, bir konunun okunması, bir reklam videosunun izlenmesi. Tur ve deneme
+olaylarında kaç sorunun doğru, yanlış veya boş olduğu yazar; hangi soruya ne
+cevap verdiğin yazmaz. Her olayla
 birlikte rastgele bir uygulama kimliği, cihaz modeli, işletim sistemi ve
 uygulama sürümü, dil ve IP adresinden çıkarılan yaklaşık konum gider. Adın,
-e-postan ve yazdığın metinler gitmez.</p>
+e-postan ve Listelerim'e eklediklerin gitmez.</p>
 
 <h2>Çökme raporları</h2>
-<p>Uygulama çökerse Google Firebase Crashlytics üzerinden bir rapor gönderir:
-teknik hata kaydı, cihaz modeli, işletim sistemi ve uygulama sürümü, boş bellek
-ve hemen önce gezilen ekranlar. Rapor, rastgele bir kurulum kimliği taşır.</p>
+<p>Uygulama çökerse veya bir hatayı atlatırsa Google Firebase Crashlytics
+üzerinden bir rapor gönderir: teknik hata kaydı, cihaz modeli, işletim sistemi
+ve uygulama sürümü, boş bellek, seçtiğin tema ve hemen önce gezilen ekranlar. Rapor, rastgele bir kurulum kimliği taşır.</p>
+
+<h2>Uzaktan ayarlar</h2>
+<p>Uygulama en sık 12 saatte bir Google Firebase Remote Config'den birkaç ayar
+alır: güncelleme gerekip gerekmediği ve reklamların ne sıklıkta çıkacağı. Bu
+istekle birlikte rastgele bir kurulum kimliği, uygulama sürümü, dil, ülke ve
+saat dilimi gibi teknik bilgiler gider. Bozuk bir sürümü durdurabilmenin tek
+yolu bu olduğu için aşağıdaki anahtar bunu kapatmaz.</p>
 
 <h2>Kapatmak için</h2>
 <p>Profil › Hakkında ve gizlilik › <strong>Kullanım verisini paylaş</strong>
 anahtarı hem kullanım olaylarını hem çökme raporlarını durdurur. Uygulama aynı
-şekilde çalışmaya devam eder. Bu anahtar reklamları kapatmaz.</p>
+şekilde çalışmaya devam eder. Bu anahtar reklamları ve uzaktan ayarları
+kapatmaz.</p>
 
 <h2>Verileri kim işler, ne kadar saklanır</h2>
 <div class="table"><table>
@@ -79,6 +94,7 @@ anahtarı hem kullanım olaylarını hem çökme raporlarını durdurur. Uygulam
 <tr><td>Reklam verileri</td><td>Google (AdMob)</td><td>Google'ın kendi politikasına göre</td></tr>
 <tr><td>Kullanım olayları</td><td>Google LLC (Firebase Analytics), bizim adımıza</td><td>En fazla 14 ay</td></tr>
 <tr><td>Çökme raporları</td><td>Google LLC (Firebase Crashlytics), bizim adımıza</td><td>90 gün</td></tr>
+<tr><td>Uzaktan ayar için kurulum kimliği</td><td>Google LLC (Firebase), bizim adımıza</td><td>Biz silinmesini isteyene kadar; istekten sonra en fazla 180 gün</td></tr>
 <tr><td>Bize gönderdiğin e-postalar</td><td>Google (Gmail)</td><td>En fazla 2 yıl</td></tr>
 </tbody>
 </table></div>
@@ -91,7 +107,7 @@ Verilerini satmayız ve burada yazanların dışında kimseyle paylaşmayız.</p
 <li><strong>Veri sorumlusu:</strong> Strigidae Studio (Nejdet Dalaslan),
 İstanbul, Türkiye; <a href="mailto:studiostrigidae@gmail.com">studiostrigidae@gmail.com</a>.</li>
 <li><strong>İşlenen veriler:</strong> yukarıda sayılan reklam verileri, kullanım
-olayları, çökme raporları ve cihaz bilgileri.</li>
+olayları, çökme raporları, kurulum kimliği ve cihaz bilgileri.</li>
 <li><strong>Amaç:</strong> uygulamayı ücretsiz sunabilmek için reklam
 göstermek, reklamlarda sahteciliği önlemek, hataları gidermek ve uygulamayı
 geliştirmek.</li>
